@@ -1,16 +1,19 @@
-# notes
+📱 Notes App - Flutter Firebase
+Aplikasi Catatan Cerdas dengan Firebase Authentication dan SQLite Local Storage
 
-A new Flutter project.
+👨‍💻 Identitas Pengembang
+Nama : Rifki Febrian
+NIM	: 23552011430
+Kelas	: TIF 23 CID A
+Mata Kuliah	Pemrograman Mobile 2
+Dosen Pengampu	Nova Agustina, ST., M.Kom.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
+🚀 Cara Instalasi
+Instalasi via APK:
+Download file app-release.apk
 
-A few resources to get you started if this is your first Flutter project:
+Aktifkan "Install from Unknown Sources" di pengaturan Android
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Install aplikasi di perangkat Android
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
